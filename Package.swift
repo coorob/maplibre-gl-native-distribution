@@ -13,7 +13,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapLibre",
-            url: "https://github.com/coorob/maplibre-gl-native-distribution/releases/download/6.27.0-traska.109/MapLibre.xcframework.zip",
-            checksum: "d5ead4d00ef71d5d449dcd7d9b952c4c77d03c23b4cc71f290dbab2ee7132e92")
+            url: "https://github.com/coorob/maplibre-gl-native-distribution/releases/download/6.27.0-traska.110/MapLibre.xcframework.zip",
+            checksum: "f4279c8b4e38c9862000a48f35a5dbf6921b29f00ef56c39b1f0bc4e204ab222")
     ]
 )
